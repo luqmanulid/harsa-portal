@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { ArrowRight, Check, Radio, RefreshCw, Zap } from "lucide-react";
 
 const SERVICES = [
@@ -175,19 +176,30 @@ export function Services() {
                     </div>
                   </div>
 
-                  <a
-                    href={waUrl}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className={`mt-7 inline-flex items-center justify-center gap-2 w-full px-4 py-3 rounded-lg text-sm font-semibold transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-harsa-blue ${
-                      service.featured
-                        ? "bg-harsa-blue hover:bg-harsa-blue-dark text-white shadow-sm"
-                        : "bg-harsa-blue-soft hover:bg-harsa-blue text-harsa-blue hover:text-white"
-                    }`}
-                  >
-                    Diskusikan via WhatsApp
-                    <ArrowRight className="w-4 h-4" aria-hidden="true" />
-                  </a>
+                  <div className="mt-7 space-y-2.5">
+                    <a
+                      href={waUrl}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className={`inline-flex items-center justify-center gap-2 w-full px-4 py-3 rounded-lg text-sm font-semibold transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-harsa-blue ${
+                        service.featured
+                          ? "bg-harsa-blue hover:bg-harsa-blue-dark text-white shadow-sm"
+                          : "bg-harsa-blue-soft hover:bg-harsa-blue text-harsa-blue hover:text-white"
+                      }`}
+                    >
+                      Diskusikan via WhatsApp
+                      <ArrowRight className="w-4 h-4" aria-hidden="true" />
+                    </a>
+                    {service.featured && (
+                      <Link
+                        href="/layanan/instalasi-spklu"
+                        className="inline-flex items-center justify-center gap-1.5 w-full px-4 py-2 rounded-lg text-xs font-semibold text-harsa-blue hover:bg-harsa-blue-soft transition-colors"
+                      >
+                        Lihat detail layanan SPKLU
+                        <ArrowRight className="w-3.5 h-3.5" aria-hidden="true" />
+                      </Link>
+                    )}
+                  </div>
                 </article>
               );
             })}

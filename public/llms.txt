@@ -1,0 +1,34 @@
+# PT. Harsa Kala Solusindo
+
+> Perusahaan rekayasa dan kontraktor infrastruktur energi & telekomunikasi di Indonesia. Spesialis Jasa Instalasi & Pembangunan SPKLU Mobil Listrik (AC/DC Fast Charging), Instalasi Rectifier & Battery BTS Telekomunikasi, serta Pembangunan Battery Swap Station (BSS) Motor Listrik.
+
+## Profil Singkat
+- **Nama Resmi**: PT. Harsa Kala Solusindo
+- **Kantor Pusat**: Gedung Office 8, Level 18-A, Jalan Senopati No. 8B, Kawasan SCBD, Jakarta Selatan, DKI Jakarta, Indonesia
+- **Telepon / WhatsApp**: +62 877-7879-0064
+- **Area Layanan**: Jabodetabek dan seluruh wilayah Indonesia
+- **Website**: https://harsa-portal.vercel.app
+
+## Layanan Utama
+
+### 1. Jasa Instalasi & Pembangunan SPKLU Mobil Listrik
+- Halaman khusus: https://harsa-portal.vercel.app/layanan/instalasi-spklu
+- Lingkup: Survey daya listrik eksisting & desain layout area parkir, pekerjaan sipil (pondasi charger, bollard, kanopi), instalasi panel distribusi MDP/SDP, sistem grounding & proteksi arus, pemasangan unit EV Charger AC (7 kW – 22 kW) dan DC Fast Charging (60 kW – 240 kW+), pengujian keamanan, hingga commissioning dan serah terima siap operasi.
+- Cocok untuk: Gedung perkantoran, pusat perbelanjaan/mall, hotel, rest area, kawasan komersial, fleet kendaraan listrik, dan operator SPKLU.
+
+### 2. Instalasi Rectifier & Battery BTS Telekomunikasi
+- Lingkup: Survey & perencanaan beban daya DC -48V, instalasi rak rectifier & wiring DC, pengadaan dan penggantian battery bank (VRLA / Lithium), load test, commissioning, serta maintenance berkala untuk menara telekomunikasi/BTS.
+
+### 3. Pembangunan Battery Swap Station (BSS) Motor Listrik
+- Lingkup: Survey lokasi & kesiapan sumber daya listrik, perakitan dan instalasi kabinet tukar baterai (EV 2W), wiring & proteksi kelistrikan, integrasi sistem, commissioning, dan dukungan operasional SLA.
+
+## Metodologi Kerja
+1. **Survey & Assessment**: Peninjauan lokasi, pengukuran kapasitas daya eksisting, jalur kabel, serta kebutuhan sipil & K3.
+2. **Engineering & Desain**: Gambar kerja teknis, single-line diagram (SLD), spesifikasi material, dan jadwal eksekusi.
+3. **Instalasi & Integrasi**: Pemasangan perangkat oleh tim teknis berpengalaman sesuai standar K3 & kelistrikan.
+4. **Commissioning & Handover**: Pengujian beban penuh, dokumentasi laporan akhir, dan dukungan purna jual.
+
+## Kontak Konsultasi & Penawaran
+- WhatsApp: https://wa.me/6287778790064
+- Telepon: +62 877-7879-0064
+- Alamat: Gedung Office 8, Level 18-A, Jl. Senopati No. 8B, SCBD, Jakarta Selatan

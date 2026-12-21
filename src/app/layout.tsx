@@ -20,26 +20,32 @@ const geistMono = Geist_Mono({
   display: "swap",
 });
 
-const siteUrl = process.env.NEXT_PUBLIC_APP_URL ?? "http://localhost:3000";
+const siteUrl =
+  process.env.NEXT_PUBLIC_APP_URL ?? "https://harsa-portal.vercel.app";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
+  alternates: {
+    canonical: "/",
+  },
   title: {
-    default: "PT. Harsa Kala Solusindo — Infrastruktur Energi & Telekomunikasi",
+    default:
+      "PT. Harsa Kala Solusindo — Jasa Instalasi SPKLU, Rectifier BTS & BSS",
     template: "%s | PT. Harsa Kala Solusindo",
   },
   description:
-    "PT. Harsa Kala Solusindo menyediakan solusi rekayasa infrastruktur energi dan telekomunikasi: Instalasi Rectifier & Battery BTS, Pembangunan SPKLU Mobil Listrik, dan BSS Motor Listrik.",
+    "Kontraktor jasa instalasi & pembangunan SPKLU mobil listrik (AC/DC Fast Charging), instalasi Rectifier & Battery BTS, dan BSS motor listrik di Indonesia. PT. Harsa Kala Solusindo — SCBD Jakarta Selatan.",
   keywords: [
+    "Jasa Instalasi SPKLU",
+    "Kontraktor Pembangunan SPKLU",
+    "Pembangunan SPKLU Mobil Listrik",
+    "Instalasi EV Charger Indonesia",
     "PT. Harsa Kala Solusindo",
     "Instalasi Rectifier BTS",
     "Battery BTS",
-    "Pembangunan SPKLU",
-    "SPKLU Mobil Listrik",
     "Battery Swap Station",
     "BSS Motor Listrik",
-    "Infrastruktur Energi",
-    "Infrastruktur Telekomunikasi",
+    "Infrastruktur Energi dan Telekomunikasi",
     "SCBD Jakarta Selatan",
   ],
   authors: [{ name: "PT. Harsa Kala Solusindo" }],
