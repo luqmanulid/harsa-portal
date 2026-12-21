@@ -6,11 +6,11 @@ import { ArrowRight, Menu, X } from "lucide-react";
 import { HarsaLogo } from "./Logo";
 
 const NAV_LINKS = [
-  { href: "#tentang", id: "tentang", label: "Tentang" },
-  { href: "#layanan", id: "layanan", label: "Layanan" },
-  { href: "#metodologi", id: "metodologi", label: "Keunggulan" },
-  { href: "#proyek", id: "proyek", label: "Proyek" },
-  { href: "#kontak", id: "kontak", label: "Kontak" },
+  { href: "/#tentang", id: "tentang", label: "Tentang" },
+  { href: "/#layanan", id: "layanan", label: "Layanan" },
+  { href: "/#proyek", id: "proyek", label: "Proyek" },
+  { href: "/artikel", id: "artikel", label: "Artikel" },
+  { href: "/#kontak", id: "kontak", label: "Kontak" },
 ] as const;
 
 export function Navbar() {
@@ -65,20 +65,20 @@ export function Navbar() {
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex items-center justify-between h-20">
-          <a
-            href="#beranda"
+          <Link
+            href="/"
             className="flex items-center group focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-harsa-blue rounded-md"
             aria-label="PT. Harsa Kala Solusindo Beranda"
           >
             <HarsaLogo variant="light" size="md" />
-          </a>
+          </Link>
 
           <nav
             className="hidden md:flex items-center gap-8 text-sm font-medium text-harsa-slate"
             aria-label="Navigasi Utama"
           >
             {NAV_LINKS.map((item) => (
-              <a
+              <Link
                 key={item.id}
                 href={item.href}
                 className={`nav-link hover:text-harsa-ink transition-colors focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-harsa-blue rounded-sm ${
@@ -86,7 +86,7 @@ export function Navbar() {
                 }`}
               >
                 {item.label}
-              </a>
+              </Link>
             ))}
           </nav>
 
@@ -97,13 +97,13 @@ export function Navbar() {
             >
               Portal
             </Link>
-            <a
-              href="#kontak"
+            <Link
+              href="/#kontak"
               className="inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-lg bg-harsa-blue hover:bg-harsa-blue-dark text-white text-sm font-semibold transition-all shadow-sm hover:shadow-md focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-harsa-blue"
             >
               Konsultasi Proyek
               <ArrowRight className="w-4 h-4" aria-hidden="true" />
-            </a>
+            </Link>
           </div>
 
           <button
@@ -130,14 +130,14 @@ export function Navbar() {
         >
           <div className="px-4 pt-3 pb-5 space-y-1">
             {NAV_LINKS.map((item) => (
-              <a
+              <Link
                 key={item.id}
                 href={item.href}
                 onClick={() => setMobileOpen(false)}
                 className="block px-3 py-2.5 rounded-lg text-sm font-medium text-harsa-slate hover:bg-harsa-surface hover:text-harsa-ink"
               >
                 {item.label}
-              </a>
+              </Link>
             ))}
             <div className="pt-3 mt-2 border-t border-harsa-line flex flex-col gap-2">
               <Link
@@ -147,14 +147,14 @@ export function Navbar() {
               >
                 Masuk Portal
               </Link>
-              <a
-                href="#kontak"
+              <Link
+                href="/#kontak"
                 onClick={() => setMobileOpen(false)}
                 className="flex items-center justify-center gap-2 w-full px-4 py-3 rounded-lg bg-harsa-blue hover:bg-harsa-blue-dark text-white text-sm font-semibold"
               >
                 Konsultasi Proyek
                 <ArrowRight className="w-4 h-4" aria-hidden="true" />
-              </a>
+              </Link>
             </div>
           </div>
         </div>

@@ -28,6 +28,12 @@
 3. **Instalasi & Integrasi**: Pemasangan perangkat oleh tim teknis berpengalaman sesuai standar K3 & kelistrikan.
 4. **Commissioning & Handover**: Pengujian beban penuh, dokumentasi laporan akhir, dan dukungan purna jual.
 
+## Artikel & Panduan Teknis
+- Indeks Artikel: https://harsa-portal.vercel.app/artikel
+- Panduan Lengkap Instalasi & Pembangunan SPKLU Mobil Listrik di Indonesia: https://harsa-portal.vercel.app/artikel/panduan-instalasi-pembangunan-spklu-indonesia
+- Perbedaan AC Charger vs DC Fast Charging untuk SPKLU: https://harsa-portal.vercel.app/artikel/perbedaan-ac-charger-dan-dc-fast-charging-spklu
+- Standar K3, Panel Proteksi, dan Grounding pada Instalasi SPKLU & Rectifier BTS: https://harsa-portal.vercel.app/artikel/standar-k3-grounding-instalasi-spklu-dan-rectifier-bts
+
 ## Kontak Konsultasi & Penawaran
 - WhatsApp: https://wa.me/6287778790064
 - Telepon: +62 877-7879-0064
